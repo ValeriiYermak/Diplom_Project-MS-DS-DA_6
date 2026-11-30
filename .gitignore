@@ -1,0 +1,12 @@
+.idea/
+__pycache__/
+*.pkl
+*.xlsx
+*.xls
+*.pdf
+*.docx
+*.pptx
+*.png
+user_inputs.json
+pv_roof_result.json
+offer_result.json
